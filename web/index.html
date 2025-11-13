@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edge Detection Web Viewer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Edge Detection Viewer</h1>
+            <p class="subtitle">Web-based viewer for processed camera frames</p>
+        </header>
+        
+        <main>
+            <div class="viewer-section">
+                <div class="canvas-container">
+                    <canvas id="frameCanvas"></canvas>
+                    <div class="canvas-overlay">
+                        <span class="overlay-text">Processed Frame</span>
+                    </div>
+                </div>
+                
+                <div class="controls">
+                    <button id="demoButton" class="btn btn-primary">Generate Demo Frame</button>
+                    <button id="wsButton" class="btn btn-secondary">Simulate WebSocket Stream</button>
+                    <label for="fileInput" class="btn btn-secondary">
+                        Load Image
+                        <input type="file" id="fileInput" accept="image/*" style="display: none;">
+                    </label>
+                </div>
+            </div>
+            
+            <div class="stats-section">
+                <h2>Frame Statistics</h2>
+                <div id="statsContainer" class="stats-container">
+                    <div class="stat-item">
+                        <strong>FPS:</strong> 0
+                    </div>
+                    <div class="stat-item">
+                        <strong>Resolution:</strong> 0 × 0
+                    </div>
+                    <div class="stat-item">
+                        <strong>Processing Time:</strong> 0 ms
+                    </div>
+                    <div class="stat-item">
+                        <strong>Last Update:</strong> --
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Edge Detection Viewer - TypeScript Web Interface</p>
+        </footer>
+    </div>
+    
+    <script type="module" src="dist/index.js"></script>
+</body>
+</html>
+
